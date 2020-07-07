@@ -1,2 +1,2 @@
 Realizar tablero de visión del problema:https://github.com/marianalondonoruiz/equipo5_ha_ppi2020/blob/master/WhatsApp%20Image%202020-07-07%20at%203.17.03%20PM.jpeg
-Realizar tablero de visión del problema:
+Realizar tablero de visión del problema:https://github.com/marianalondonoruiz/equipo5_ha_ppi2020/blob/master/WhatsApp%20Image%202020-07-07%20at%203.28.22%20PM.jpeg
