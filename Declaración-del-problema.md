@@ -1,1 +1,0 @@
-## https://github.com/marianalondonoruiz/equipo5_ha_ppi2020/blob/master/declaracion%20del%20problema.png
