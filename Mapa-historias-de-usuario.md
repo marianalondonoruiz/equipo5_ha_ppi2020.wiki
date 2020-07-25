@@ -1,1 +1,0 @@
-## https://github.com/marianalondonoruiz/equipo5_ha_ppi2020/blob/master/imagenes/Mapa%20de%20historia%20de%20usuarios.png
