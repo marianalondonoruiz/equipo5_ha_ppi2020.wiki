@@ -1,1 +1,1 @@
-## https://github.com/marianalondonoruiz/equipo5_ha_ppi2020/blob/master/flujo%20de%20tareas.png
+## https://github.com/marianalondonoruiz/equipo5_ha_ppi2020/blob/master/flujodetareas-technologyabad.pdf
