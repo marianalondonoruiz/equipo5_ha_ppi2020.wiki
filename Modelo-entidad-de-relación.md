@@ -1,1 +1,0 @@
-## https://github.com/marianalondonoruiz/equipo5_ha_ppi2020/blob/master/Modelo%20entidad%20de%20relaci%C3%B3n.png
