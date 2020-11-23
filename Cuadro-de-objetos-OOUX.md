@@ -1,1 +1,1 @@
-## https://github.com/marianalondonoruiz/equipo5_ha_ppi2020/blob/master/ooux%20cuadro%20de%20objetos.png
+## https://github.com/marianalondonoruiz/equipo5_ha_ppi2020/blob/master/Documentacion/ooux%20cuadro%20de%20objetos.png
