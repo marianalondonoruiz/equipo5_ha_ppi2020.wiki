@@ -1,1 +1,1 @@
-## https://github.com/marianalondonoruiz/equipo5_ha_ppi2020/blob/master/mapa%20historias%20de%20usuario.png
+## https://github.com/marianalondonoruiz/equipo5_ha_ppi2020/blob/master/Documentacion/mapa%20historias%20de%20usuario.png
