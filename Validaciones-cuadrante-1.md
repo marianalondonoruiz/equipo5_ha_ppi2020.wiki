@@ -1,1 +1,1 @@
-## https://github.com/marianalondonoruiz/equipo5_ha_ppi2020/blob/master/validacion%201.png
+## https://github.com/marianalondonoruiz/equipo5_ha_ppi2020/blob/master/Documentacion/validacion%201.png
