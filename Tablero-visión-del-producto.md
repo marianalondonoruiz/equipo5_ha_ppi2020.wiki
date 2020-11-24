@@ -1,1 +1,1 @@
-## https://github.com/marianalondonoruiz/equipo5_ha_ppi2020/blob/master/tablero%20vision%20del%20producto.png
+## https://github.com/marianalondonoruiz/equipo5_ha_ppi2020/blob/master/Documentacion/tablero%20vision%20del%20producto.png
