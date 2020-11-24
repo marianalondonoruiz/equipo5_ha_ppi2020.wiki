@@ -5,7 +5,7 @@ const mysqlConnection  = require('../db/db');
 
 router.get('/estudiantes', (req, res) => {
      
-  mysqlConnection.query('SELECT * FROM actores ', (err, rows, fields) => {
+  mysqlConnection.query('SELECT * FROM Estudiante ', (err, rows, fields) => {
       if (!err) {
         res.json(rows);
       } else {
@@ -16,7 +16,7 @@ router.get('/estudiantes', (req, res) => {
 
 router.get('/estudiante/:id', (req, res) => {
     const { id } = req.params; 
-    mysqlConnection.query('SELECT * FROM actores WHERE id = ?', 
+    mysqlConnection.query('SELECT * FROM Estudiantes WHERE id = ?', 
     [id], (err, rows, fields) => {
       if (!err) {
         res.json(rows[0]);
