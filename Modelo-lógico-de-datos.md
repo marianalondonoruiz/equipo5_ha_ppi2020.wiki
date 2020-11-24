@@ -1,0 +1,1 @@
+## https://github.com/marianalondonoruiz/equipo5_ha_ppi2020/blob/master/Documentacion/modelo%20logico%20de%20datos.png
